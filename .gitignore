@@ -1,0 +1,13 @@
+/.gradle/
+/.settings/
+/.project
+/.classpath
+/.idea/
+/.vscode/
+/bin/
+/docs/
+/target/
+/build/
+
+*.swp
+

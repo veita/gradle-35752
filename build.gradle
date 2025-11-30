@@ -1,0 +1,8 @@
+
+tasks.register('bar', Exec) {
+    outputs.cacheIf { false }
+    standardOutput = System.out
+    errorOutput    = System.err
+    workingDir buildDir
+    commandLine 'bar.sh'
+}
